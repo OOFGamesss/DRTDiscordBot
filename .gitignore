@@ -1,0 +1,37 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Test / tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets and local runtime data (keep .env.example in git)
+.env
+.env.local
+
+# Bot-persisted per-guild settings (URLs, channel IDs)
+guild_settings.json
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Editors (remove a line if you want that tool committed)
+.idea/

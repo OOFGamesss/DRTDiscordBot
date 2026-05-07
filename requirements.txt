@@ -1,0 +1,4 @@
+# Pinned versions. Upgrade only after you have tested locally.
+discord.py==2.7.1
+playwright==1.59.0
+python-dotenv==1.2.2
